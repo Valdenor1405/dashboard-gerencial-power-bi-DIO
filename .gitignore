@@ -1,0 +1,14 @@
+# Arquivos temporários
+~$*
+*.tmp
+*.temp
+
+# Cache e sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos locais do Power BI
+*.pbit.local
+
+# Opcional: remova esta linha caso queira versionar o PBIX
+# *.pbix
